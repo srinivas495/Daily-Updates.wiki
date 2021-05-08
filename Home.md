@@ -2,9 +2,9 @@ Srinivas Daily-Updates Page!
 
 General Qus:
 -----------
-API Testing
-Mobile Testing
-Automation Testing
-DB Testing
-Performance Testing
-Test Management tool JIRA
+1. API Testing
+1. Mobile Testing
+1. Automation Testing
+1. DB Testing
+1. Performance Testing
+1. Test Management tool JIRA
